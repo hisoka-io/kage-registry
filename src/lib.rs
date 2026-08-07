@@ -1,11 +1,9 @@
-pub fn hello() -> &'static str {
-    "hello world"
-}
+//! In-memory mirror of the on-chain KageRegistry solver set.
 
-#[cfg(test)]
-mod tests {
-    #[test]
-    fn says_hello() {
-        assert_eq!(super::hello(), "hello world");
-    }
-}
+mod abi;
+mod indexer;
+mod sync;
+mod types;
+
+pub use indexer::RegistryIndexer;
+pub use types::{Config, Error, Solver, SolverStatus, SolverUpdate, SyncState};
