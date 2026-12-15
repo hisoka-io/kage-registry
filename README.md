@@ -36,3 +36,5 @@ cargo run --bin main
 ```sh
 cargo test
 ```
+
+> **Archived.** This is an earlier version of Kage. Kage, Hisoka's private solver network, is being rebuilt alongside Howl; this repository is kept for reference. See [hisoka-io](https://github.com/hisoka-io).
